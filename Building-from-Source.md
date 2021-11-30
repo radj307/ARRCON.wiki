@@ -4,7 +4,7 @@ Requires C++20
 
 ### Windows
 - [SharedLib](https://github.com/radj307/SharedLib)  
-  Contains my string library & variadic/concept template helper header.
+  Contains my string library & variadic/concept template helpers.
 - [cli-opt-lib](https://github.com/radj307/cli-opt-lib)  
   Used for parsing commandline options
 - [cpp-file-parser](https://github.com/radj307/cpp-file-parser)  
