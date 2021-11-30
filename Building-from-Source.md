@@ -1,5 +1,6 @@
 # Dependencies
-The project was made using VS2022 on x64 Windows.
+The project was made using VS2022 on x64 Windows.  
+Requires C++20
 
 ### Windows
 1. [SharedLib](https://github.com/radj307/SharedLib)
