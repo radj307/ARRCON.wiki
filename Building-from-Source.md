@@ -1,6 +1,6 @@
 # Dependencies
 The project was made using VS2022 on x64 Windows.  
-Requires C++20
+As of version 2.0.0, I am using CMake with the _Visual Studio 17 2022_ generator.  
 
 ### Windows
 #### My libraries, use the `cmake` branch.
