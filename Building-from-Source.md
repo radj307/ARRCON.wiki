@@ -10,4 +10,4 @@ You can install the library dependencies from the commandline by using `git subm
 
 Once the directory is set up, you can use your preferred IDE if it supports building from CMakeLists.txt by opening it in the repository root directory & building, or manually by running `cmake .` & building using VS Build Tools.  
 
-I haven't tested on other compilers, it is unlikely to work but may be possible with some fiddling.
+I haven't tested on other compilers, it is unlikely to work but may be possible with some minor changes.
