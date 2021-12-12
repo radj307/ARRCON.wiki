@@ -8,4 +8,6 @@
 
 You can install the library dependencies from the commandline by using `git submodule init && git submodule update` from the repository root.
 
-Once the directory is set up, you can use your preferred IDE if it supports building from CMakeLists.txt by opening it in the repository root directory & building.
+Once the directory is set up, you can use your preferred IDE if it supports building from CMakeLists.txt by opening it in the repository root directory & building, or manually by running `cmake .` & building using VS Build Tools.  
+
+I haven't tested on other compilers, it is unlikely to work but may be possible with some fiddling.
