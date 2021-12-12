@@ -7,3 +7,5 @@
 - [libunistd](https://github.com/robinrowe/libunistd)  
 
 You can install the library dependencies from the commandline by using `git submodule init && git submodule update` from the repository root.
+
+Once the directory is set up, you can use your preferred IDE if it supports building from CMakeLists.txt by opening it in the repository root directory & building.
