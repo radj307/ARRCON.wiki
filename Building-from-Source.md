@@ -8,6 +8,7 @@ Building ARRCON from source is a relatively painless process, and is automated w
   - I use MSVC 17.0 on windows, and gcc 10 on Linux.
     You can use any compiler you want, so long as it is compatible with C++20 features, like concepts.
 
+
 ## 2.  Library Dependencies
 ### If you're building from source as a user, you can skip this step as the process is automated with git.
 
@@ -19,11 +20,13 @@ The __Windows__ version requires an additional library:
 
 Submodules for both are included in the repository, and will automatically be cloned in step 3.
 
+
 ## 3.  Generating the Build Files with CMake
 
 ### Short Version
 
-Use this one-liner to clone the repository in the current working directory, initialize all submodules, and 
+You can use this one-liner command to quickly clone & build the project files in the current working directory.
+`git clone https://github.com/radj307/ARRCON && cd ARRCON && git submodule update --init --recursive && cmake -S . -B out`
 
 ### Long Version
 
@@ -42,19 +45,32 @@ _Note: If you're using __Linux__ or __macOS__, you don't need `libunistd` and sh
 
  4. Enter the path to the root `ARRCON` directory in "Where is the source code"  
  ![](https://i.imgur.com/OQaqX5h.png)  
+
  5. Create a build output directory: `ARRCON/out`, and enter its location in "Where to build the binaries"  
  ![](https://i.imgur.com/lHjZhUP.png)  
+
  6. Next, click __Configure__ and select a compiler.  
  ![](https://i.imgur.com/VMH1ZCg.png)  
  ![](https://i.imgur.com/HXLZYI3.png)  
  Once the configuring step is complete, you should see this message:  
- ![](https://i.imgur.com/PySzWMH.png)  
+ ![](https://i.imgur.com/oHwS6sG.png)  
  You can ignore any warnings that appear, so long as they aren't errors.  
+
  7. Click __Generate__ to generate the project files using your compiler.  
  ![](https://i.imgur.com/ugIeKWh.png)  
+
  8. Now we'll open the generated project files using whichever generator you chose in step 6.   
  ![](https://i.imgur.com/RDY6aNL.png)  
+
  9. Open the project and compile it using your preferred compiler.  
- For Visual Studio, simply build the project with `CTRL+SHIFT+B`
+
+## 4.  Building the Executable
+### Visual Studio
+ 1. Switch the configuration to "Release" or "MinSizeRel"  
+ ![](https://i.imgur.com/NyRYh2s.png)  
+ 2. Then R+Click on the ARRCON project in the solution explorer, and select "Build"  
+ ![](https://i.imgur.com/XWkK5WU.png)  
+ 3. The generated executable will be in the `out` directory.  
+ If you used the "Release" configuration, the executable will be located here: `out/ARRCON/Release/ARRCON.exe`
 
 
