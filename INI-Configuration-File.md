@@ -1,4 +1,3 @@
-# INI Configuration File
 The program will look for the INI in the same directory as itself, with the same filename. _Keep this is mind if you rename the executable!_  
 
 #### Example
