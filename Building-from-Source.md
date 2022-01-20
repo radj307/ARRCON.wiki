@@ -1,13 +1,60 @@
-# Dependencies
-## Tools
-- [CMake](https://cmake.org/download/) _(At least v3.15)_  
-- [Visual Studio 2022](https://visualstudio.microsoft.com/downloads/) or [Visual Studio 2022 Build Tools](https://aka.ms/vs/17/release/vs_BuildTools.exe)
-## Libraries
-- [307lib](https://github.com/radj307/307lib)  
+
+# Building ARRCON From Source
+Building ARRCON from source is a relatively painless process, and is automated with git submodules.  
+
+## 1.  External Dependencies
+- CMake v3.20 or newer
+- A C++ Compiler
+  - I use MSVC 17.0 on windows, and gcc 10 on Linux.
+    You can use any compiler you want, so long as it is compatible with C++20 features, like concepts.
+
+## 2.  Library Dependencies
+### If you're building from source as a user, you can skip this step as the process is automated with git.
+
+- [307lib](https://github.com/radj307/307lib)   
+
+The __Windows__ version requires an additional library:
+
 - [libunistd](https://github.com/robinrowe/libunistd)  
 
-You can install the library dependencies from the commandline by using `git submodule init && git submodule update` from the repository root.
+Submodules for both are included in the repository, and will automatically be cloned in step 3.
 
-Once the directory is set up, you can use your preferred IDE if it supports building from CMakeLists.txt by opening it in the repository root directory & building, or manually by running `cmake .` & building using VS Build Tools.  
+## 3.  Generating the Build Files with CMake
 
-I haven't tested on other compilers, it is unlikely to work but may be possible with some changes.
+### Short Version
+
+Use this one-liner to clone the repository in the current working directory, initialize all submodules, and 
+
+### Long Version
+
+Using your preferred terminal _(or git client)_, `cd` to a workspace directory of your choice, then enter the following commands:  
+1. First, we'll need a copy of the source code:   
+   `git clone https://github.com/radj307/ARRCON && cd ARRCON`  
+   
+2. Next we'll need to download the dependencies:  
+`git submodule update --init --recursive`  
+_Note: If you're using __Linux__ or __macOS__, you don't need `libunistd` and should use this command:_ `git submodule update --init --recursive 307lib`  
+
+ 3. Finally, we'll build the executable for your OS using `cmake-gui`:  
+ Open `cmake-gui`:  
+ ![](https://i.imgur.com/grrERPy.png)  
+ If you're using CMake CLI, I'll assume you already know what you're doing & won't spend time writing the same guide twice.  
+
+ 4. Enter the path to the root `ARRCON` directory in "Where is the source code"  
+ ![](https://i.imgur.com/OQaqX5h.png)  
+ 5. Create a build output directory: `ARRCON/out`, and enter its location in "Where to build the binaries"  
+ ![](https://i.imgur.com/lHjZhUP.png)  
+ 6. Next, click __Configure__ and select a compiler.  
+ ![](https://i.imgur.com/VMH1ZCg.png)  
+ ![](https://i.imgur.com/HXLZYI3.png)  
+ Once the configuring step is complete, you should see this message:  
+ ![](https://i.imgur.com/PySzWMH.png)  
+ You can ignore any warnings that appear, so long as they aren't errors.  
+ 7. Click __Generate__ to generate the project files using your compiler.  
+ ![](https://i.imgur.com/ugIeKWh.png)  
+ 8. Now we'll open the generated project files using whichever generator you chose in step 6.   
+ ![](https://i.imgur.com/RDY6aNL.png)  
+ 9. Open the project and compile it using your preferred compiler.  
+ For Visual Studio, simply build the project with `CTRL+SHIFT+B`
+
+
