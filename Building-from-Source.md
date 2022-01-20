@@ -1,4 +1,3 @@
-
 # Building ARRCON From Source
 Building ARRCON from source is a relatively painless process, and is automated with git submodules.  
 
@@ -64,9 +63,10 @@ _Note: If you're using __Linux__ or __macOS__, you don't need `libunistd` and sh
 
  9. Open the project and compile it using your preferred compiler.  
 
+
 ## 4.  Building the Executable
 ### Visual Studio
- 1. Switch the configuration to "Release" or "MinSizeRel"  
+ 1. Switch the configuration to ___Release___ or ___MinSizeRel___  
  ![](https://i.imgur.com/NyRYh2s.png)  
  2. Then R+Click on the ARRCON project in the solution explorer, and select "Build"  
  ![](https://i.imgur.com/XWkK5WU.png)  
