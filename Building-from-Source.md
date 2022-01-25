@@ -27,6 +27,8 @@ Submodules for both are included in the repository, and will automatically be cl
 You can use this one-liner command to quickly clone & build the project files in the current working directory.
 `git clone https://github.com/radj307/ARRCON && cd ARRCON && git submodule update --init --recursive && cmake -S . -B out`
 
+You can then skip to [part 4](https://github.com/radj307/ARRCON/wiki/Building-from-Source#4--building-the-executable).
+
 ### Long Version
 
 Using your preferred terminal _(or git client)_, `cd` to a workspace directory of your choice, then enter the following commands:  
@@ -65,12 +67,13 @@ _Note: If you're using __Linux__ or __macOS__, you don't need `libunistd` and sh
 
 
 ## 4.  Building the Executable
+This section assumes that you are familiar with compiling C++ code, unless you're using Visual Studio.  
+
 ### Visual Studio
  1. Switch the configuration to ___Release___ or ___MinSizeRel___  
  ![](https://i.imgur.com/NyRYh2s.png)  
  2. Then R+Click on the ARRCON project in the solution explorer, and select "Build"  
  ![](https://i.imgur.com/XWkK5WU.png)  
- 3. The generated executable will be in the `out` directory.  
- If you used the "Release" configuration, the executable will be located here: `out/ARRCON/Release/ARRCON.exe`
+ 3. The generated executable will be located in this subdirectory: `out/build/<CONFIGURATION>/ARRCON/`  
 
 
