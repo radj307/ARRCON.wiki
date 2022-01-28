@@ -30,14 +30,15 @@ The only requirement is choosing a unique name that you'll use instead of the ho
 And to connect to the saved host: `ARRCON -S myServer`  
 ![](https://i.imgur.com/Vnsej0j.png)
 
-You can also run one-off commands like this:  
+You can run one-off commands like this:  
 ![](https://i.imgur.com/lNIzFQF.png) ![](https://i.imgur.com/qGflkGc.png) ![](https://i.imgur.com/OdAlzAI.png)
 
-or use scripts with the `-f`|`--file` option:  
+Use scripts with the `-f`|`--file` option, or shell redirection operators:  
 ![](https://i.imgur.com/HEe9bc7.png)  
+![](https://i.imgur.com/BMLR8EF.png)  
 Scripts are simple text files that contain one command per line.  
-You can comment lines by using ';' or '#'.
+You can comment lines by using `;` or `#`.
 ```ini
 # This is a comment
-help ;< That's a command
+maps ;< That's a command
 ```
