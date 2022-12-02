@@ -37,7 +37,7 @@ Using your preferred terminal _(or git client)_, `cd` to a workspace directory o
    
 2. Next we'll need to download the dependencies:  
 `git submodule update --init --recursive`  
-_Note: If you're using __Linux__ or __macOS__, you don't need `libunistd` and should use this command:_ `git submodule update --init --recursive 307lib`  
+_Note: If you're using __Linux__ or __macOS__, you can use this command instead:_ `git submodule update --init --recursive 307lib`  
 
  3. Finally, we'll build the executable for your OS using `cmake-gui`:  
  Open `cmake-gui`:  
