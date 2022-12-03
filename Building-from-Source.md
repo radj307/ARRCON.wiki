@@ -1,33 +1,27 @@
 # Building ARRCON From Source
 Building ARRCON from source is a relatively painless process, and is automated with git submodules.  
 
-## 1.  External Dependencies
-- CMake v3.22 or newer
-- A C++ Compiler
-  - I use MSVC 17.0 on windows, and gcc 10 on Linux.
-    You can use any compiler you want, so long as it is compatible with C++20 features, like concepts & `constexpr` `std::string`.
+## Prerequisites
+- `git`
+- [CMake](https://cmake.org/) v3.22 or newer
+- A C++ Compiler.
+  - `MSVC 17.0` *or newer* on Windows
+  - `gcc-10` *or newer* on POSIX (Linux/macOS)
+- [Ninja](https://ninja-build.org/)
 
-
-## 2.  Library Dependencies
-### If you're building from source as a user, you can skip this step as the process is automated with git.
-
-- [307lib](https://github.com/radj307/307lib)   
-
-The __Windows__ version requires an additional library:
-
-- [libunistd](https://github.com/robinrowe/libunistd)  
-
-Submodules for both are included in the repository, and will automatically be cloned in step 3.
-
-
-## 3.  Generating the Build Files with CMake
+## Process
 
 ### Short Version
 
-You can use this one-liner command to quickly clone & build the project files in the current working directory.
-`git clone https://github.com/radj307/ARRCON && cd ARRCON && git submodule update --init --recursive && cmake -S . -B out`
-
-You can then skip to [part 4](https://github.com/radj307/ARRCON/wiki/Building-from-Source#4--building-the-executable).
+Run the following commands in a terminal:  
+```
+git clone https://github.com/radj307/ARRCON
+cd ARRCON
+git submodule update --init --recursive
+cmake -B build -DCMAKE_BUILD_TYPE=Release -G Ninja
+cmake --build build --config Release
+```
+The executable will be located at `build/ARRCON/ARRCON` *(or `build/ARRCON/ARRCON.exe` on Windows)*.  
 
 ### Long Version
 
@@ -64,10 +58,6 @@ _Note: If you're using __Linux__ or __macOS__, you can use this command instead:
  ![](https://i.imgur.com/RDY6aNL.png)  
 
  9. Open the project and compile it using your preferred compiler.  
-
-
-## 4.  Building the Executable
-This section assumes that you are familiar with compiling C++ code, unless you're using Visual Studio.  
 
 ### Visual Studio
  1. Switch the configuration to ___Release___ or ___MinSizeRel___  
