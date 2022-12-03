@@ -9,7 +9,7 @@ Building ARRCON from source is a relatively painless process, and is automated w
   - `gcc-10` *or newer* on POSIX (Linux/macOS)
 - [Ninja](https://ninja-build.org/)
 
-## Process
+## Building The Executable
 
 ### Short Version
 
