@@ -5,7 +5,7 @@ Building ARRCON from source is a relatively painless process, and is automated w
 - CMake v3.22 or newer
 - A C++ Compiler
   - I use MSVC 17.0 on windows, and gcc 10 on Linux.
-    You can use any compiler you want, so long as it is compatible with C++20 features, like concepts.
+    You can use any compiler you want, so long as it is compatible with C++20 features, like concepts & `constexpr` `std::string`.
 
 
 ## 2.  Library Dependencies
