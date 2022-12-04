@@ -3,15 +3,20 @@ Building ARRCON from source is a relatively painless process, and is automated w
 
 ## Prerequisites
 - `git`
-- [CMake](https://cmake.org/) v3.22 or newer
+- [`cmake`](https://cmake.org/) v3.22 or newer
 - A C++ Compiler.
   - `MSVC 17.0` *or newer* on Windows
   - `gcc-10` *or newer* on POSIX (Linux/macOS)
-- [Ninja](https://ninja-build.org/)
+- [`ninja`](https://ninja-build.org/)
 
-> ### :warning: macOS
-> FelixKLG wrote a great step-by-step process for setting up the dependencies on macOS, which can be found here:  
-> https://github.com/radj307/ARRCON/issues/11#issuecomment-1336290603
+### Additional Prerequisites for macOS
+*(Credits: [FelixKLG](https://github.com/radj307/ARRCON/issues/11#issuecomment-1336290603))*
+- [XCode](https://apps.apple.com/us/app/xcode/id497799835?mt=12)
+- XCode Command Line Tools  
+  Once XCode has been installed, you can install the commandline tools by running `xcode-select --install` from a terminal.
+- *(optional)* [Homebrew](https://brew.sh)  
+  Recommended for installing the prerequisites as packages from the commandline.  
+  Once installed, you can setup all of the other prerequisites by running `brew install gcc cmake ninja` from a terminal.
 
 ## Building The Executable
 
