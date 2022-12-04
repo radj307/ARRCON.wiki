@@ -9,6 +9,10 @@ Building ARRCON from source is a relatively painless process, and is automated w
   - `gcc-10` *or newer* on POSIX (Linux/macOS)
 - [Ninja](https://ninja-build.org/)
 
+> ### :warning: macOS
+> FelixKLG wrote a great step-by-step process for setting up the dependencies on macOS, which can be found here:  
+> https://github.com/radj307/ARRCON/issues/11#issuecomment-1336290603
+
 ## Building The Executable
 
 ### Short Version
