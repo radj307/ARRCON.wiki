@@ -1,12 +1,14 @@
 # Building ARRCON From Source
 Building ARRCON from source is a relatively painless process, and is automated with git submodules.  
 
-## Prerequisites
+## Prerequisites (v4+)
 - `git`
 - [`cmake`](https://cmake.org/) v3.22 or newer
-- A C++ Compiler.
-  - `MSVC 17.0` *or newer* on Windows
-  - `gcc-10` *or newer* on POSIX (Linux/macOS)
+- C++ Compiler:
+  - **Windows:** MSVC 17.0 or newer
+  - **Linux:** `gcc-10` or newer
+  - **macOS:** `clang` 16 or newer  
+    *(Prior to v4, the macOS version was compiled with `gcc-10`)*
 - [`ninja`](https://ninja-build.org/)
 
 ### Additional Prerequisites for macOS
