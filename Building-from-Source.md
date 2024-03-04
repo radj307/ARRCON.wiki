@@ -18,7 +18,7 @@ Building ARRCON from source is a relatively painless process, and is automated w
   Once XCode has been installed, you can install the commandline tools by running `xcode-select --install` from a terminal.
 - *(optional)* [Homebrew](https://brew.sh)  
   Recommended for installing the prerequisites as packages from the commandline.  
-  Once installed, you can setup all of the other prerequisites by running `brew install gcc cmake ninja` from a terminal.
+  Once installed, you can setup all of the other prerequisites by running `brew install llvm@16 cmake ninja` from a terminal.
 
 ## Building The Executable
 
